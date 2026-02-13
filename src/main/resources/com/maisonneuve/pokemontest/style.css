@@ -1,0 +1,269 @@
+
+/* ──────────── FOND PRINCIPAL ──────────── */
+.root-pane {
+    -fx-background-color: linear-gradient(to bottom, #1a1a2e, #16213e, #0f3460);
+}
+
+/* ──────────── BARRE DE RECHERCHE ──────────── */
+.search-box {
+    -fx-background-color: rgba(255, 255, 255, 0.08);
+    -fx-background-radius: 20;
+    -fx-padding: 25 30 15 30;
+}
+
+.search-title {
+    -fx-text-fill: white;
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+
+.search-subtitle {
+    -fx-text-fill: #8a8a9a;
+    -fx-font-size: 12px;
+}
+
+.search-field {
+    -fx-background-color: rgba(255, 255, 255, 0.12);
+    -fx-background-radius: 25;
+    -fx-border-color: rgba(255, 255, 255, 0.15);
+    -fx-border-radius: 25;
+    -fx-border-width: 1.5;
+    -fx-text-fill: white;
+    -fx-prompt-text-fill: #7a7a8a;
+    -fx-font-size: 14px;
+    -fx-padding: 10 20 10 20;
+    -fx-cursor: text;
+}
+
+.search-field:focused {
+    -fx-border-color: #e94560;
+    -fx-background-color: rgba(233, 69, 96, 0.08);
+    -fx-effect: dropshadow(gaussian, rgba(233, 69, 96, 0.3), 12, 0, 0, 0);
+}
+
+/* ──────────── LISTE DE SUGGESTIONS ──────────── */
+.suggestion-list {
+    -fx-background-color: #1e2a42;
+    -fx-background-radius: 12;
+    -fx-border-color: rgba(255, 255, 255, 0.1);
+    -fx-border-radius: 12;
+    -fx-border-width: 1;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.5), 15, 0, 0, 5);
+}
+
+.suggestion-list .list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #c8c8d8;
+    -fx-font-size: 13px;
+    -fx-padding: 8 15;
+    -fx-cursor: hand;
+}
+
+.suggestion-list .list-cell:hover {
+    -fx-background-color: rgba(233, 69, 96, 0.2);
+    -fx-text-fill: white;
+}
+
+.suggestion-list .list-cell:selected {
+    -fx-background-color: rgba(233, 69, 96, 0.35);
+    -fx-text-fill: white;
+}
+
+/* Scrollbar dans la liste */
+.suggestion-list .scroll-bar:vertical {
+    -fx-background-color: transparent;
+    -fx-pref-width: 6;
+}
+.suggestion-list .scroll-bar:vertical .thumb {
+    -fx-background-color: rgba(255, 255, 255, 0.15);
+    -fx-background-radius: 3;
+}
+
+/* ──────────── CARTE POKÉMON (détails) ──────────── */
+.pokemon-card {
+    -fx-background-color: rgba(255, 255, 255, 0.06);
+    -fx-background-radius: 20;
+    -fx-border-color: rgba(255, 255, 255, 0.08);
+    -fx-border-radius: 20;
+    -fx-border-width: 1;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 20, 0, 0, 5);
+}
+
+.pokemon-image-container {
+    -fx-background-color: rgba(255, 255, 255, 0.05);
+    -fx-background-radius: 75;
+    -fx-padding: 10;
+}
+
+.pokemon-name {
+    -fx-text-fill: white;
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+}
+
+.pokemon-id {
+    -fx-text-fill: #e94560;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+
+.pokemon-info-label {
+    -fx-text-fill: #a0a0b5;
+    -fx-font-size: 13px;
+}
+
+/* ──────────── BADGES DE TYPES ──────────── */
+.type-badge-container {
+    -fx-spacing: 8;
+    -fx-alignment: center;
+}
+
+.type-badge {
+    -fx-background-radius: 15;
+    -fx-padding: 5 14;
+    -fx-text-fill: white;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 4, 0, 0, 1);
+}
+
+/* Couleurs par type de Pokémon */
+.type-normal    { -fx-background-color: #a8a878; }
+.type-fire      { -fx-background-color: #f08030; }
+.type-water     { -fx-background-color: #6890f0; }
+.type-electric  { -fx-background-color: #f8d030; -fx-text-fill: #333; }
+.type-grass     { -fx-background-color: #78c850; }
+.type-ice       { -fx-background-color: #98d8d8; -fx-text-fill: #333; }
+.type-fighting  { -fx-background-color: #c03028; }
+.type-poison    { -fx-background-color: #a040a0; }
+.type-ground    { -fx-background-color: #e0c068; -fx-text-fill: #333; }
+.type-flying    { -fx-background-color: #a890f0; }
+.type-psychic   { -fx-background-color: #f85888; }
+.type-bug       { -fx-background-color: #a8b820; }
+.type-rock      { -fx-background-color: #b8a038; }
+.type-ghost     { -fx-background-color: #705898; }
+.type-dragon    { -fx-background-color: #7038f8; }
+.type-dark      { -fx-background-color: #705848; }
+.type-steel     { -fx-background-color: #b8b8d0; -fx-text-fill: #333; }
+.type-fairy     { -fx-background-color: #ee99ac; }
+
+/* ──────────── SECTION STATS ──────────── */
+.stats-title {
+    -fx-text-fill: white;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+
+.stat-label {
+    -fx-text-fill: #c8c8d8;
+    -fx-font-size: 13px;
+    -fx-min-width: 80;
+}
+
+.stat-value {
+    -fx-text-fill: white;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-min-width: 35;
+}
+
+/* ──────────── BARRES DE PROGRESSION ──────────── */
+.progress-bar {
+    -fx-pref-width: 200;
+    -fx-pref-height: 10;
+    -fx-background-radius: 5;
+}
+
+.progress-bar > .track {
+    -fx-background-color: rgba(255, 255, 255, 0.08);
+    -fx-background-radius: 5;
+}
+
+.progress-bar > .bar {
+    -fx-background-radius: 5;
+    -fx-background-insets: 0;
+}
+
+/* Couleurs spécifiques par stat */
+.hp-bar > .bar {
+    -fx-background-color: linear-gradient(to right, #ff6b6b, #ee5a24);
+}
+
+.attack-bar > .bar {
+    -fx-background-color: linear-gradient(to right, #f39c12, #e74c3c);
+}
+
+.defense-bar > .bar {
+    -fx-background-color: linear-gradient(to right, #3498db, #2980b9);
+}
+
+.speed-bar > .bar {
+    -fx-background-color: linear-gradient(to right, #2ecc71, #27ae60);
+}
+
+/* ──────────── SÉPARATEUR ──────────── */
+.separator {
+    -fx-background-color: transparent;
+}
+
+.separator > .line {
+    -fx-border-color: rgba(255, 255, 255, 0.08);
+    -fx-border-width: 1 0 0 0;
+}
+
+/* ──────────── MESURES (taille/poids) ──────────── */
+.measure-box {
+    -fx-background-color: rgba(255, 255, 255, 0.06);
+    -fx-background-radius: 12;
+    -fx-padding: 10 20;
+    -fx-alignment: center;
+    -fx-min-width: 120;
+}
+
+.measure-value {
+    -fx-text-fill: white;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+.measure-label {
+    -fx-text-fill: #7a7a8a;
+    -fx-font-size: 11px;
+}
+
+/* ──────────── BARRE DE STATUT ──────────── */
+.status-bar {
+    -fx-background-color: rgba(0, 0, 0, 0.2);
+    -fx-padding: 8 20;
+}
+
+.status-label {
+    -fx-text-fill: #6a6a7a;
+    -fx-font-size: 11px;
+}
+
+/* ──────────── SCROLL PANE ──────────── */
+.scroll-pane {
+    -fx-background-color: transparent;
+    -fx-background: transparent;
+}
+
+.scroll-pane > .viewport {
+    -fx-background-color: transparent;
+}
+
+.scroll-pane .scroll-bar:vertical {
+    -fx-background-color: transparent;
+    -fx-pref-width: 8;
+}
+
+.scroll-pane .scroll-bar:vertical .thumb {
+    -fx-background-color: rgba(255, 255, 255, 0.12);
+    -fx-background-radius: 4;
+}
+
+.scroll-pane .scroll-bar:vertical .increment-button,
+.scroll-pane .scroll-bar:vertical .decrement-button {
+    -fx-pref-height: 0;
+    -fx-padding: 0;
+}
